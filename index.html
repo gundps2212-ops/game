@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
 <title>REALITY GLITCH – Escape the Impossible</title>
 <link rel="stylesheet" href="./style.css">
 
@@ -10,8 +10,8 @@
 <body>
 <div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
 <div id="hud"></div><button id="pause" aria-label="Pause">Ⅱ</button><div id="msg"></div><div id="flash"></div>
-<div id="touch"><div class="tcol"><button class="tbtn" id="left">◀</button><button class="tbtn" id="right">▶</button><button class="tbtn" id="crouch">▼</button></div><div class="tcol"><button class="tbtn" id="rewind">↺</button><button class="tbtn" id="real">⇄</button><button class="tbtn big" id="dash">⇢</button><button class="tbtn big" id="jump">▲</button></div></div>
-<div id="menu"></div>
+<div id="touch"><div class="tcol"><button class="tbtn" id="left" aria-label="Left"><span>◀</span><small>Left</small></button><button class="tbtn" id="right" aria-label="Right"><span>▶</span><small>Right</small></button><button class="tbtn" id="crouch" aria-label="Duck"><span>▼</span><small>Duck</small></button></div><div class="tcol"><button class="tbtn" id="rewind" aria-label="Rewind"><span>↺</span><small>Rewind</small></button><button class="tbtn" id="real" aria-label="Reality"><span>⇄</span><small>Reality</small></button><button class="tbtn big" id="dash" aria-label="Dash"><span>⇢</span><small>Dash</small></button><button class="tbtn big" id="jump" aria-label="Jump"><span>▲</span><small>Jump</small></button></div></div>
+<div id="rotateHint">Landscape recommended · Rotate for a larger view</div><div id="menu"></div>
 <script type="module" src="./game.js"></script>
 </body>
 </html>

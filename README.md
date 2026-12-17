@@ -1,5 +1,7 @@
-REALITY GLITCH v4.0
+REALITY GLITCH 4.1 Mobile Edition
 
-Run npm install, npm run dev. Build: npm run build.
-90 normal levels use deterministic platform layouts and four required energy cores. Boss levels retain v3 mechanics. E switches reality; Q rewinds movement. Existing local save retained.
-Syntax checked; browser playthrough and all-level solvability not verified.
+npm install
+npm run dev
+npm run build
+
+Mobile: landscape recommended; portrait supported. Touch controls support simultaneous actions. Existing levels and save key retained. Pause returns to menu (existing behavior). Syntax checked; physical device and production build not verified.
